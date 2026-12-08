@@ -1,0 +1,10 @@
+# Medios pesados: viven en Google Drive
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.psd
+render/
+entrada/
+canon/poses/
+__pycache__/

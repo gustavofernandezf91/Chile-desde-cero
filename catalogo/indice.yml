@@ -1,0 +1,16 @@
+# Índice del catálogo. Prefijos: PER VES ESC ESC-A OBJ MAP DAT DOC UI SFX MUS
+# Cada recurso: id, descripcion, epoca, lugar, origen, licencia, referencia_visual, episodios, ruta_drive
+personajes:
+  - id: PER-001
+    descripcion: joven del presente, polerón amarillo y mochila
+    variante: A
+    origen: ChatGPT (hoja de Otro.Dato)
+    referencia: canon/referencias/otrodato_joven_poleron_amarillo.jpg
+    episodios: []
+  - id: PER-002
+    descripcion: weichafe mapuche con trarilonko y makuñ
+    variante: A
+    origen: ChatGPT (hoja de Otro.Dato)
+    referencia: canon/referencias/otrodato_mapuche_y_colonial.jpg
+    nota: verificar vestuario por época antes de usar
+    episodios: []
