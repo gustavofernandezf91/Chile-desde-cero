@@ -2,8 +2,8 @@
 
 - Código: T08E087 · El país que vivía del salitre (piloto 2)
 - Pregunta central: ¿Cómo un fertilizante del desierto financió al Estado chileno?
-- Respuesta en una frase: el Estado dejó la explotación del salitre en manos privadas y cobró una suma fija
-  por cada quintal exportado; entre 1890 y 1920 ese impuesto fue su principal fuente de ingresos
+- Respuesta en una frase: el Estado dejó la explotación del salitre en manos privadas y cobró un monto por
+  cada quintal exportado; entre 1890 y 1920 ese impuesto fue su principal fuente de ingresos
   (C28, C26, C33).
 - Huella en el presente: Humberstone y Santa Laura, Patrimonio Mundial desde 2005 (C08).
 - Pasos del desarrollo y herramienta visual de cada uno:
@@ -15,7 +15,7 @@
   tira del tiempo, lugar ancla (huella).
 - Nivel de humor (0 a 3): 1, sobre el mecanismo fiscal; nunca sobre los trabajadores.
 - Afirmaciones a verificar (van a verificacion.yml): 40 en total; usadas en el guion: C01, C02, C04, C06,
-  C07, C08, C11, C12, C14, C19, C26, C28, C31, C32, C33; bloqueantes: C30, C40.
+  C07, C08, C11, C12, C14, C19, C26, C36, C28, C31, C32, C33; bloqueantes: C30, C40.
   C03 y C24 siguen pendientes: no hay visualización porcentual aprobada.
 
 ## Estado (2026-12-08)

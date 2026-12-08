@@ -53,8 +53,7 @@ afirmaciones:
   texto_guion:
   - 'G01: Este saco lo sacaron obreros y lo vendió una empresa privada. Pero, al salir de Chile, cobraba
     el Estado.'
-  - 'G04: Y en el puerto, lo clave: por cada quintal exportado, el Estado cobraba una suma fija. Sin importar
-    quién fuera el dueño ni cuánto ganara.'
+  - 'G04: Y al exportarse, lo clave: el Estado cobraba un monto por cada quintal, no una parte de la ganancia.'
 - id: C03
   origen: dossier ChatGPT
   bloque: gancho
@@ -125,7 +124,8 @@ afirmaciones:
 - id: C06
   origen: dossier ChatGPT
   bloque: desarrollo
-  texto: La competencia de los fertilizantes sintéticos antecedió al colapso de 1929–1930.
+  texto: La competencia de los fertilizantes sintéticos, desde la Primera Guerra Mundial (ca. 1914), antecedió
+    al colapso de 1929–1930.
   marca: documentado
   fuentes:
   - id: F-0027
@@ -136,16 +136,19 @@ afirmaciones:
     id_dossier: F-05
     pagina: secciones 1–2
     nota: Causas de largo plazo
+  - id: F-0026
+    pagina: apdo. 7
+    nota: La guerra abarató el nitrato sintético (añadida por Claude)
   desacuerdo: 'no'
   estado_dossier: verificada
   estado: verificada
   contraste_claude: F-0027 sitúa la competencia de los fertilizantes artificiales desde 1914; F-0026 (apdo.
-    7) dice que la guerra abarató el sintético.
+    7) dice que la guerra abarató el sintético. Texto ampliado por Claude con la fecha de inicio, sostenida
+    por F-0027 y F-0026.
   uso_en_guion: sí
   texto_guion:
   - 'G08: ¿Por qué se vino abajo? No fue de golpe: el abono sintético compitió desde la Primera Guerra
-    Mundial, y la crisis de 1929 golpeó a una industria ya debilitada, según los economistas Lüders y
-    Wagner.'
+    Mundial. Y, según los economistas Lüders y Wagner, la crisis de 1929 golpeó a una industria ya debilitada.'
 - id: C07
   origen: dossier ChatGPT
   bloque: matiz
@@ -167,8 +170,7 @@ afirmaciones:
   uso_en_guion: sí
   texto_guion:
   - 'G08: ¿Por qué se vino abajo? No fue de golpe: el abono sintético compitió desde la Primera Guerra
-    Mundial, y la crisis de 1929 golpeó a una industria ya debilitada, según los economistas Lüders y
-    Wagner.'
+    Mundial. Y, según los economistas Lüders y Wagner, la crisis de 1929 golpeó a una industria ya debilitada.'
 - id: C08
   origen: dossier ChatGPT
   bloque: huella
@@ -252,8 +254,8 @@ afirmaciones:
   contraste_claude: Sin cambios.
   uso_en_guion: sí
   texto_guion:
-  - 'G07: Mientras, en la oficina, trabajadores chilenos, peruanos y bolivianos cobraban en fichas para
-    la pulpería. Y también trabajaban mujeres: cantineras, lavanderas, costureras.'
+  - 'G07: Mientras, en la oficina, muchos trabajadores chilenos, peruanos y bolivianos cobraban en fichas
+    para la pulpería. Y también trabajaban mujeres: cantineras, lavanderas, costureras.'
 - id: C12
   origen: dossier ChatGPT
   bloque: desarrollo
@@ -275,8 +277,8 @@ afirmaciones:
     ese matiz.
   uso_en_guion: sí
   texto_guion:
-  - 'G07: Mientras, en la oficina, trabajadores chilenos, peruanos y bolivianos cobraban en fichas para
-    la pulpería. Y también trabajaban mujeres: cantineras, lavanderas, costureras.'
+  - 'G07: Mientras, en la oficina, muchos trabajadores chilenos, peruanos y bolivianos cobraban en fichas
+    para la pulpería. Y también trabajaban mujeres: cantineras, lavanderas, costureras.'
 - id: C13
   origen: dossier ChatGPT
   bloque: escenario
@@ -316,13 +318,13 @@ afirmaciones:
     nota: Carros Decauville hacia y desde los cachuchos (añadida por Claude)
   desacuerdo: Falta segundo testimonio específico del transporte interno.
   estado_dossier: pendiente
-  estado: verificada
+  estado: verificada (Claude; falta contraste ChatGPT y aprobación)
   contraste_claude: 'Segunda fuente hallada por Claude: F-0033 describe los carros Decauville que llevan
     material a los cachuchos. Propuesta: verificada.'
-  uso_en_guion: visual
+  uso_en_guion: sí
   texto_guion:
-  - 'G03: El caliche llegaba en carros a enormes tinas, los cachuchos. De ahí salía el salitre: seco,
-    ensacado y en tren hasta el puerto.'
+  - 'G03: El caliche llegaba en carros a los cachuchos. Tras varios pasos salía el salitre, que se ensacaba
+    y bajaba en tren al puerto.'
 - id: C15
   origen: dossier ChatGPT
   bloque: personajes
@@ -415,8 +417,8 @@ afirmaciones:
   contraste_claude: Sin cambios.
   uso_en_guion: sí
   texto_guion:
-  - 'G07: Mientras, en la oficina, trabajadores chilenos, peruanos y bolivianos cobraban en fichas para
-    la pulpería. Y también trabajaban mujeres: cantineras, lavanderas, costureras.'
+  - 'G07: Mientras, en la oficina, muchos trabajadores chilenos, peruanos y bolivianos cobraban en fichas
+    para la pulpería. Y también trabajaban mujeres: cantineras, lavanderas, costureras.'
 - id: C20
   origen: dossier ChatGPT
   bloque: matiz
@@ -545,11 +547,11 @@ afirmaciones:
   desacuerdo: 'F-0025 dice «por tonelada» en el texto y «por quintal» en la nota: incoherencia interna.
     Los montos no se usan.'
   estado: verificada (Claude; falta contraste ChatGPT y aprobación)
-  contraste_claude: ''
+  contraste_claude: 'La voz dice «un monto por cada quintal, no una parte de la ganancia»: no dice «fija»
+    porque el monto cambió (1880, 1897).'
   uso_en_guion: sí
   texto_guion:
-  - 'G04: Y en el puerto, lo clave: por cada quintal exportado, el Estado cobraba una suma fija. Sin importar
-    quién fuera el dueño ni cuánto ganara.'
+  - 'G04: Y al exportarse, lo clave: el Estado cobraba un monto por cada quintal, no una parte de la ganancia.'
 - id: C27
   origen: Claude, auditoría del 2026-12-08
   bloque: personajes
@@ -558,8 +560,9 @@ afirmaciones:
   fuentes: []
   desacuerdo: F-0026 no nombra a Aduanas; buscar memoria de Hacienda o reglamento aduanero.
   estado: pendiente
-  contraste_claude: Mientras siga pendiente, el personaje P4 es «funcionario fiscal del puerto» sin rótulo
-    de aduana.
+  contraste_claude: 'Mientras siga pendiente, el personaje P4 es «funcionario fiscal del puerto» sin rótulo
+    de aduana. También condiciona S02 y S06: si no se cierra, el funcionario se ubica en una oficina fiscal
+    neutra, no en el muelle.'
   uso_en_guion: 'no'
 - id: C28
   origen: Claude, auditoría del 2026-12-08
@@ -643,8 +646,8 @@ afirmaciones:
   contraste_claude: ''
   uso_en_guion: sí
   texto_guion:
-  - 'G03: El caliche llegaba en carros a enormes tinas, los cachuchos. De ahí salía el salitre: seco,
-    ensacado y en tren hasta el puerto.'
+  - 'G03: El caliche llegaba en carros a los cachuchos. Tras varios pasos salía el salitre, que se ensacaba
+    y bajaba en tren al puerto.'
 - id: C32
   origen: Claude, auditoría del 2026-12-08
   bloque: desarrollo
@@ -662,8 +665,8 @@ afirmaciones:
   contraste_claude: ''
   uso_en_guion: sí
   texto_guion:
-  - 'G03: El caliche llegaba en carros a enormes tinas, los cachuchos. De ahí salía el salitre: seco,
-    ensacado y en tren hasta el puerto.'
+  - 'G03: El caliche llegaba en carros a los cachuchos. Tras varios pasos salía el salitre, que se ensacaba
+    y bajaba en tren al puerto.'
 - id: C33
   origen: Claude, auditoría del 2026-12-08
   bloque: desarrollo
@@ -678,10 +681,12 @@ afirmaciones:
     nota: '1900, 1913 y 1920: 49,3–55,9 %, más que todos los demás derechos de aduana juntos'
   desacuerdo: 'no'
   estado: verificada (Claude; falta contraste ChatGPT y aprobación)
-  contraste_claude: 'Formulación cualitativa por defecto del guion: no depende de C03.'
+  contraste_claude: 'La voz dice «por décadas, desde fines del siglo diecinueve»: el inicio en 1890 tiene
+    una sola fuente (F-0026).'
   uso_en_guion: sí
   texto_guion:
-  - 'G06: Y entre 1890 y 1920, ese impuesto fue la principal fuente de ingresos del Estado chileno.'
+  - 'G06: Y por décadas, desde fines del siglo diecinueve, ese impuesto fue la principal fuente de ingresos
+    del Estado chileno.'
 - id: C34
   origen: Claude, auditoría del 2026-12-08
   bloque: matiz
@@ -727,6 +732,9 @@ afirmaciones:
   estado: verificada (Claude; falta contraste ChatGPT y aprobación)
   contraste_claude: Reemplaza al particular (C10, pendiente) como personaje P1.
   uso_en_guion: visual
+  texto_guion:
+  - 'G01: Este saco lo sacaron obreros y lo vendió una empresa privada. Pero, al salir de Chile, cobraba
+    el Estado.'
 - id: C37
   origen: Claude, auditoría del 2026-12-08
   bloque: desarrollo
@@ -792,5 +800,5 @@ afirmaciones:
   texto_guion:
   - 'G01: Este saco lo sacaron obreros y lo vendió una empresa privada. Pero, al salir de Chile, cobraba
     el Estado.'
-  - 'G03: El caliche llegaba en carros a enormes tinas, los cachuchos. De ahí salía el salitre: seco,
-    ensacado y en tren hasta el puerto.'
+  - 'G03: El caliche llegaba en carros a los cachuchos. Tras varios pasos salía el salitre, que se ensacaba
+    y bajaba en tren al puerto.'
