@@ -1,0 +1,796 @@
+# Archivo de verificación — T08E087 · El país que vivía del salitre (piloto 2)
+# Protocolo: sección 11 del documento maestro y docs/prompt_investigacion_chatgpt.md.
+# C01–C24 vienen del registro de ChatGPT (investigacion/T08E087_registro.yaml), con sus
+# fuentes traducidas a identificadores globales (fuentes/F-0025 a F-0050 = F-01 a F-26 del dossier).
+# C25–C40 los agregó Claude en la auditoría. «verificada (Claude…)» = dos fuentes abiertas por
+# Claude; faltan los pasos 2 (contraste ChatGPT) y 3 (aprobación de Gustavo).
+# uso_en_guion: sí · no · condicional · visual · mapa · «sí, bloqueante» (entra solo si se aprueba).
+
+episodio: T08E087
+actualizado: '2026-12-08'
+afirmaciones:
+- id: C01
+  origen: dossier ChatGPT
+  bloque: gancho
+  texto: El nitrato natural chileno se destinó a fertilizantes de mercados extranjeros, entre ellos Europa.
+  marca: documentado
+  fuentes:
+  - id: F-0028
+    id_dossier: F-04
+    pagina: s. p., texto
+    nota: Promoción internacional
+  - id: F-0039
+    id_dossier: F-15
+    pagina: s. p., descripción
+    nota: Uso agrícola en Europa y América
+  desacuerdo: 'no'
+  estado_dossier: verificada
+  estado: verificada
+  contraste_claude: Sin cambios.
+  uso_en_guion: sí
+  texto_guion:
+  - 'G02: Tras la guerra del Pacífico, Chile controlaba el desierto del salitre. Y en Europa lo compraban
+    como abono.'
+- id: C02
+  origen: dossier ChatGPT
+  bloque: desarrollo
+  texto: El Estado recaudaba un gravamen a la exportación de salitre.
+  marca: documentado
+  fuentes:
+  - id: F-0025
+    id_dossier: F-01
+    pagina: 9, tabla 2
+    nota: Ingresos por impuesto
+  - id: F-0026
+    id_dossier: F-02
+    pagina: cap. II, apartados 2–3
+    nota: Política fiscal salitrera
+  desacuerdo: 'no'
+  estado_dossier: verificada
+  estado: verificada
+  contraste_claude: 'Claude abrió F-0025 (tabla 2) y F-0026: confirmado.'
+  uso_en_guion: sí
+  texto_guion:
+  - 'G01: Este saco lo sacaron obreros y lo vendió una empresa privada. Pero, al salir de Chile, cobraba
+    el Estado.'
+  - 'G04: Y en el puerto, lo clave: por cada quintal exportado, el Estado cobraba una suma fija. Sin importar
+    quién fuera el dueño ni cuánto ganara.'
+- id: C03
+  origen: dossier ChatGPT
+  bloque: gancho
+  texto: En 1920 el impuesto representó alrededor de la mitad de los ingresos fiscales.
+  marca: documentado
+  fuentes:
+  - id: F-0025
+    id_dossier: F-01
+    pagina: 9, tabla 2
+    nota: 49,3 %
+  - id: F-0030
+    id_dossier: F-06
+    pagina: apartado antecedentes; página pendiente
+    nota: 49,65 %
+  rango: 49,3 % F-01; 49,65 % F-06
+  desacuerdo: Independencia de bases estadísticas por confirmar.
+  estado_dossier: pendiente
+  estado: pendiente
+  contraste_claude: 'F-0025 define «fiscal revenue» sin decir si es ordinario o total; F-0026 usa «ingresos
+    ordinarios». Sigue pendiente: independencia y denominador. Solo entra en la variante de nivel 2 de
+    los cien sacos.'
+  uso_en_guion: 'no'
+- id: C04
+  origen: dossier ChatGPT
+  bloque: contexto
+  texto: En los años 1890 hubo predominio de intereses británicos en la industria.
+  marca: documentado
+  fuentes:
+  - id: F-0026
+    id_dossier: F-02
+    pagina: cap. II, apartados 2–3
+    nota: Predominio británico
+  - id: F-0031
+    id_dossier: F-07
+    pagina: s. p.
+    nota: Dominio británico
+  desacuerdo: 'no'
+  estado_dossier: verificada
+  estado: verificada
+  contraste_claude: 'F-0031 agrega un dato de 1895 (59 % de la PROPIEDAD, citando a Hernández Cornejo
+    1930). F-0026 habla de PRODUCCIÓN (casi 60 %). Son métricas distintas: el guion usa solo la formulación
+    cualitativa.'
+  uso_en_guion: sí
+  texto_guion:
+  - 'G05: La ganancia era de las empresas, en la década de 1890 sobre todo británicas. El impuesto, del
+    Estado.'
+- id: C05
+  origen: dossier ChatGPT
+  bloque: matiz
+  texto: La participación relativa chilena aumentó en las décadas siguientes.
+  marca: documentado
+  fuentes:
+  - id: F-0026
+    id_dossier: F-02
+    pagina: cap. II
+    nota: Aumento de participación chilena
+  - id: F-0032
+    id_dossier: F-08
+    pagina: 23, pendiente
+    nota: Serie atribuida sin cotejo
+  rango: '1895: 12–13 % chileno; hacia 1925: 65–68 %, aproximaciones de F-02/F-08 sin homogeneizar'
+  desacuerdo: Propiedad, capital y producción no son equivalentes.
+  estado_dossier: pendiente
+  estado: pendiente
+  contraste_claude: 'F-0031 dice que en 1901 los alemanes (20 %) superaban al capital chileno: la categoría
+    «Otros» del gráfico la oculta.'
+  uso_en_guion: 'no'
+- id: C06
+  origen: dossier ChatGPT
+  bloque: desarrollo
+  texto: La competencia de los fertilizantes sintéticos antecedió al colapso de 1929–1930.
+  marca: documentado
+  fuentes:
+  - id: F-0027
+    id_dossier: F-03
+    pagina: s. p.
+    nota: Crisis y competencia
+  - id: F-0029
+    id_dossier: F-05
+    pagina: secciones 1–2
+    nota: Causas de largo plazo
+  desacuerdo: 'no'
+  estado_dossier: verificada
+  estado: verificada
+  contraste_claude: F-0027 sitúa la competencia de los fertilizantes artificiales desde 1914; F-0026 (apdo.
+    7) dice que la guerra abarató el sintético.
+  uso_en_guion: sí
+  texto_guion:
+  - 'G08: ¿Por qué se vino abajo? No fue de golpe: el abono sintético compitió desde la Primera Guerra
+    Mundial, y la crisis de 1929 golpeó a una industria ya debilitada, según los economistas Lüders y
+    Wagner.'
+- id: C07
+  origen: dossier ChatGPT
+  bloque: matiz
+  texto: Lüders y Wagner interpretan la depresión como agravante o momento de un deterioro previo.
+  marca: interpretacion
+  fuentes:
+  - id: F-0029
+    id_dossier: F-05
+    pagina: secciones 1–2 y conclusiones
+    nota: Discusión de causalidad
+  - id: F-0030
+    id_dossier: F-06
+    pagina: antecedentes; página pendiente
+    nota: Crisis y reorganización
+  desacuerdo: No atribuir todo a un único choque.
+  estado_dossier: verificada
+  estado: verificada
+  contraste_claude: 'Interpretación: en pantalla se nombra a Lüders y Wagner.'
+  uso_en_guion: sí
+  texto_guion:
+  - 'G08: ¿Por qué se vino abajo? No fue de golpe: el abono sintético compitió desde la Primera Guerra
+    Mundial, y la crisis de 1929 golpeó a una industria ya debilitada, según los economistas Lüders y
+    Wagner.'
+- id: C08
+  origen: dossier ChatGPT
+  bloque: huella
+  texto: Humberstone y Santa Laura son patrimonio mundial desde 2005.
+  marca: documentado
+  fuentes:
+  - id: F-0039
+    id_dossier: F-15
+    pagina: s. p., ficha
+    nota: Sitio inscrito
+  - id: F-0040
+    id_dossier: F-16
+    pagina: '12'
+    nota: Fecha y descripción
+  desacuerdo: 'no'
+  estado_dossier: verificada
+  estado: verificada
+  contraste_claude: Sin cambios.
+  uso_en_guion: sí
+  texto_guion:
+  - 'G09: Hoy, Humberstone y Santa Laura son Patrimonio Mundial.'
+- id: C09
+  origen: dossier ChatGPT
+  bloque: matiz
+  texto: La actividad salitrera no terminó instantáneamente en 1930.
+  marca: documentado
+  fuentes:
+  - id: F-0039
+    id_dossier: F-15
+    pagina: s. p., descripción
+    nota: Cultura e industria durante décadas
+  - id: F-0040
+    id_dossier: F-16
+    pagina: '12'
+    nota: Cierres y reaperturas; cierre a fines de los cincuenta
+  desacuerdo: 'no'
+  estado_dossier: verificada
+  estado: verificada
+  contraste_claude: El cierre a fines de los años cincuenta tiene una sola fuente; el guion no lo usa.
+  uso_en_guion: 'no'
+- id: C10
+  origen: dossier ChatGPT
+  bloque: personajes
+  texto: El particular separaba caliche en la faena extractiva.
+  marca: documentado
+  fuentes:
+  - id: F-0035
+    id_dossier: F-11
+    pagina: apartado ocupaciones femeninas; s. p.
+    nota: Describe oficio del particular
+  - id: F-0043
+    id_dossier: F-19
+    pagina: fotografía única
+    nota: Calichera y trabajadores; no identifica oficio individual
+  desacuerdo: La segunda fuente no identifica el oficio; buscar manual de faenas.
+  estado_dossier: pendiente
+  estado: pendiente
+  contraste_claude: Sigue pendiente. F-0033 no menciona al particular. El piloto usa al derripiador (C36).
+  uso_en_guion: 'no'
+- id: C11
+  origen: dossier ChatGPT
+  bloque: personajes
+  texto: Mujeres pampinas trabajaron en cantinas, lavado y costura.
+  marca: documentado
+  fuentes:
+  - id: F-0034
+    id_dossier: F-10
+    pagina: s. p.
+    nota: Enumera oficios
+  - id: F-0035
+    id_dossier: F-11
+    pagina: apartado ocupaciones femeninas
+    nota: Censos y documentación de empresas
+  - id: F-0036
+    id_dossier: F-12
+    pagina: La pulpería y la cocina
+    nota: Trabajo de cantineras
+  desacuerdo: 'no'
+  estado_dossier: verificada
+  estado: verificada
+  contraste_claude: Sin cambios.
+  uso_en_guion: sí
+  texto_guion:
+  - 'G07: Mientras, en la oficina, trabajadores chilenos, peruanos y bolivianos cobraban en fichas para
+    la pulpería. Y también trabajaban mujeres: cantineras, lavanderas, costureras.'
+- id: C12
+  origen: dossier ChatGPT
+  bloque: desarrollo
+  texto: Las fichas se empleaban como pago y estaban vinculadas al abastecimiento en pulperías.
+  marca: documentado
+  fuentes:
+  - id: F-0033
+    id_dossier: F-09
+    pagina: s. p.
+    nota: Pago y equivalencias
+  - id: F-0036
+    id_dossier: F-12
+    pagina: La pulpería y la cocina
+    nota: Reivindicación de pago monetario y comercio
+  desacuerdo: 'no'
+  estado_dossier: verificada
+  estado: verificada
+  contraste_claude: F-0033 agrega que las fichas «no siempre equivalían» a la moneda; el guion no usa
+    ese matiz.
+  uso_en_guion: sí
+  texto_guion:
+  - 'G07: Mientras, en la oficina, trabajadores chilenos, peruanos y bolivianos cobraban en fichas para
+    la pulpería. Y también trabajaban mujeres: cantineras, lavanderas, costureras.'
+- id: C13
+  origen: dossier ChatGPT
+  bloque: escenario
+  texto: Las oficinas combinaban instalaciones industriales y campamentos de trabajadores.
+  marca: documentado
+  fuentes:
+  - id: F-0038
+    id_dossier: F-14
+    pagina: s. p.
+    nota: Campamentos y movilidad
+  - id: F-0040
+    id_dossier: F-16
+    pagina: '12'
+    nota: Infraestructura y espacios habitacionales
+  desacuerdo: 'no'
+  estado_dossier: verificada
+  estado: verificada
+  contraste_claude: Sin cambios.
+  uso_en_guion: visual
+- id: C14
+  origen: dossier ChatGPT
+  bloque: escenario
+  texto: En la pampa se utilizaban carros sobre rieles para mover caliche.
+  marca: documentado
+  fuentes:
+  - id: F-0042
+    id_dossier: F-18
+    pagina: fotografía única
+    nota: Carros y rieles visibles
+  - id: F-0038
+    id_dossier: F-14
+    pagina: s. p.
+    nota: Transporte por ferrocarril; no detalla carros de planta
+  - id: F-0033
+    id_dossier: F-09
+    pagina: s. p.
+    nota: Carros Decauville hacia y desde los cachuchos (añadida por Claude)
+  desacuerdo: Falta segundo testimonio específico del transporte interno.
+  estado_dossier: pendiente
+  estado: verificada
+  contraste_claude: 'Segunda fuente hallada por Claude: F-0033 describe los carros Decauville que llevan
+    material a los cachuchos. Propuesta: verificada.'
+  uso_en_guion: visual
+  texto_guion:
+  - 'G03: El caliche llegaba en carros a enormes tinas, los cachuchos. De ahí salía el salitre: seco,
+    ensacado y en tren hasta el puerto.'
+- id: C15
+  origen: dossier ChatGPT
+  bloque: personajes
+  texto: Sombreros de ala, prendas de manga larga y pantalones se observan en fotografías de obreros.
+  marca: documentado
+  fuentes:
+  - id: F-0042
+    id_dossier: F-18
+    pagina: fotografía única
+    nota: Prendas visibles
+  - id: F-0043
+    id_dossier: F-19
+    pagina: fotografía única
+    nota: Sombreros y pantalones
+  desacuerdo: 'no'
+  estado_dossier: verificada
+  estado: verificada
+  contraste_claude: Sin cambios.
+  uso_en_guion: visual
+- id: C16
+  origen: dossier ChatGPT
+  bloque: escenario
+  texto: Se empleaban calaminas y costra en construcciones pampinas.
+  marca: documentado
+  fuentes:
+  - id: F-0036
+    id_dossier: F-12
+    pagina: La pulpería y la cocina
+    nota: Materiales de campamento
+  - id: F-0037
+    id_dossier: F-13
+    pagina: s. p.
+    nota: Calamina en mobiliario; no acredita ambos materiales de muros
+  desacuerdo: Buscar inventario arquitectónico de 1880–1930.
+  estado_dossier: pendiente
+  estado: pendiente
+  contraste_claude: Sigue pendiente; los prompts no piden costra ni calamina en muros.
+  uso_en_guion: 'no'
+- id: C17
+  origen: dossier ChatGPT
+  bloque: escenario
+  texto: El edificio actual de la pulpería de Humberstone data de 1938.
+  marca: documentado
+  fuentes:
+  - id: F-0041
+    id_dossier: F-17
+    pagina: Arquitectura
+    nota: Fecha de construcción
+  desacuerdo: Falta segundo inventario o plano fechado.
+  estado_dossier: pendiente
+  estado: pendiente
+  contraste_claude: 'Se usa como restricción: no usar la pulpería actual de Humberstone para ca. 1905.'
+  uso_en_guion: visual
+- id: C18
+  origen: dossier ChatGPT
+  bloque: personajes
+  texto: Los cuatro personajes compuestos y su ropa coloreada son una reconstrucción artística.
+  marca: dramatizacion
+  fuentes:
+  - id: F-0042
+    id_dossier: F-18
+    pagina: fotografía única
+    nota: Referencia de silueta obrera
+  - id: F-0049
+    id_dossier: F-25
+    pagina: ficha
+    nota: Referencia contextual
+  desacuerdo: Fibras, colores, peinados, ropa de mujer, administrador y aduanero no acreditados.
+  estado_dossier: pendiente
+  estado: pendiente
+  contraste_claude: 'Declaración de dramatización: marca en pantalla. Colores y fibras siguen sin acreditar.'
+  uso_en_guion: visual
+- id: C19
+  origen: dossier ChatGPT
+  bloque: escenario
+  texto: Trabajadores de Chile, Perú y Bolivia formaron parte de la cultura pampina.
+  marca: documentado
+  fuentes:
+  - id: F-0039
+    id_dossier: F-15
+    pagina: s. p.
+    nota: Tres nacionalidades
+  - id: F-0035
+    id_dossier: F-11
+    pagina: Volumen y distribución de la población
+    nota: Migración nacional y latinoamericana
+  desacuerdo: 'no'
+  estado_dossier: verificada
+  estado: verificada
+  contraste_claude: Sin cambios.
+  uso_en_guion: sí
+  texto_guion:
+  - 'G07: Mientras, en la oficina, trabajadores chilenos, peruanos y bolivianos cobraban en fichas para
+    la pulpería. Y también trabajaban mujeres: cantineras, lavanderas, costureras.'
+- id: C20
+  origen: dossier ChatGPT
+  bloque: matiz
+  texto: Las series fiscales discrepan para 1880.
+  marca: documentado
+  fuentes:
+  - id: F-0025
+    id_dossier: F-01
+    pagina: 9, tabla 2
+    nota: 24,5 %
+  - id: F-0026
+    id_dossier: F-02
+    pagina: cap. II
+    nota: aprox. 5 %
+  rango: aprox. 5 % F-02 a 24,5 % F-01
+  desacuerdo: Definiciones y calendario por comprobar; no es intervalo homogéneo.
+  estado_dossier: pendiente
+  estado: pendiente
+  contraste_claude: 'Hallazgo de Claude: F-0025 trae también 1879 = 4,0 %; F-0026 habla de «alrededor
+    de 1880» y de ingresos ordinarios. Hipótesis por comprobar: diferencia de año contable y de denominador.
+    No resuelto.'
+  uso_en_guion: 'no'
+- id: C21
+  origen: dossier ChatGPT
+  bloque: matiz
+  texto: Las cifras fiscales seleccionadas de 1900, 1913, 1925 y 1930 requieren segunda comprobación.
+  marca: documentado
+  fuentes:
+  - id: F-0025
+    id_dossier: F-01
+    pagina: 9, tabla 2
+    nota: 55,9; 51,1; 25,7; 14,9 %
+  desacuerdo: No usar cada año como dato aprobado.
+  estado_dossier: pendiente
+  estado: pendiente
+  contraste_claude: 'Valores de F-0025 confirmados por Claude (tabla 2): 55,9; 51,1; 25,7; 14,9 %. Siguen
+    requiriendo segunda serie.'
+  uso_en_guion: 'no'
+- id: C22
+  origen: dossier ChatGPT
+  bloque: matiz
+  texto: Las cifras fiscales de 1894, 1916 y 1929 requieren segunda comprobación.
+  marca: documentado
+  fuentes:
+  - id: F-0030
+    id_dossier: F-06
+    pagina: antecedentes; página pendiente
+    nota: 67,93; 60,16; 23,65 %
+  desacuerdo: No usar cada año como dato aprobado.
+  estado_dossier: pendiente
+  estado: pendiente
+  contraste_claude: Sin cambios.
+  uso_en_guion: 'no'
+- id: C23
+  origen: dossier ChatGPT
+  bloque: matiz
+  texto: Las participaciones exactas de capital de A.5 son provisionales.
+  marca: documentado
+  fuentes:
+  - id: F-0032
+    id_dossier: F-08
+    pagina: 23, pendiente
+    nota: Serie atribuida
+  - id: F-0026
+    id_dossier: F-02
+    pagina: cap. II
+    nota: Tendencia general
+  rango: 'Británico 1895: 59–60 %; chileno 12–13 %, atribuciones preliminares F-02/F-08'
+  desacuerdo: Falta cotejo de tabla y definición homogénea.
+  estado_dossier: pendiente
+  estado: pendiente
+  contraste_claude: 'Ver C04 y C05: mezcla propiedad y producción; F-0031 y F-0032 podrían depender de
+    la misma fuente (Hernández Cornejo 1930).'
+  uso_en_guion: 'no'
+- id: C24
+  origen: dossier ChatGPT
+  bloque: desarrollo
+  texto: Los cien sacos representan cien unidades de ingreso fiscal, no producción física.
+  marca: dramatizacion
+  fuentes:
+  - id: F-0025
+    id_dossier: F-01
+    pagina: 9, tabla 2
+    nota: Base de visualización
+  - id: F-0030
+    id_dossier: F-06
+    pagina: antecedentes
+    nota: Contraste de 1920
+  desacuerdo: Depende de aprobación C03.
+  estado_dossier: pendiente
+  estado: pendiente
+  contraste_claude: Depende de C03. El piloto diseña tres niveles de la visualización (herramienta DAT-OBJ).
+  uso_en_guion: 'no'
+- id: C25
+  origen: Claude, auditoría del 2026-12-08
+  bloque: desarrollo
+  texto: Entre 1890 y fines de la década de 1910, el impuesto salitrero aportó cerca de la mitad de los
+    ingresos del Estado.
+  marca: documentado
+  fuentes:
+  - id: F-0025
+    pagina: 9, tabla 2
+    nota: '1900: 55,9 %; 1913: 51,1 %; 1920: 49,3 % de «fiscal revenue»'
+  - id: F-0026
+    pagina: apdo. 2
+    nota: «casi 50%» de los ingresos ordinarios hacia 1890, hasta por lo menos 1918
+  desacuerdo: Denominadores distintos (ordinarios frente a «fiscal revenue» sin definir). Convergen en
+    «cerca de la mitad».
+  estado: pendiente
+  contraste_claude: Formulación más amplia que C03, independiente del dato exacto de 1920. Decide Gustavo
+    si basta para «cerca de la mitad».
+  uso_en_guion: condicional
+- id: C26
+  origen: Claude, auditoría del 2026-12-08
+  bloque: desarrollo
+  texto: El impuesto a la exportación se cobraba por cantidad exportada (una suma por quintal métrico),
+    no sobre las ganancias.
+  marca: documentado
+  fuentes:
+  - id: F-0025
+    pagina: nota 2
+    nota: Derecho específico por quintal métrico desde 1880, con contenido en oro
+  - id: F-0026
+    pagina: apdo. 2
+    nota: '1880: $1,60 por quintal métrico; 1897: $3,38 oro por quintal'
+  desacuerdo: 'F-0025 dice «por tonelada» en el texto y «por quintal» en la nota: incoherencia interna.
+    Los montos no se usan.'
+  estado: verificada (Claude; falta contraste ChatGPT y aprobación)
+  contraste_claude: ''
+  uso_en_guion: sí
+  texto_guion:
+  - 'G04: Y en el puerto, lo clave: por cada quintal exportado, el Estado cobraba una suma fija. Sin importar
+    quién fuera el dueño ni cuánto ganara.'
+- id: C27
+  origen: Claude, auditoría del 2026-12-08
+  bloque: personajes
+  texto: El derecho de exportación se recaudaba en las aduanas de los puertos.
+  marca: documentado
+  fuentes: []
+  desacuerdo: F-0026 no nombra a Aduanas; buscar memoria de Hacienda o reglamento aduanero.
+  estado: pendiente
+  contraste_claude: Mientras siga pendiente, el personaje P4 es «funcionario fiscal del puerto» sin rótulo
+    de aduana.
+  uso_en_guion: 'no'
+- id: C28
+  origen: Claude, auditoría del 2026-12-08
+  bloque: gancho
+  texto: La explotación del salitre quedó en manos de empresas privadas, chilenas y extranjeras, y el
+    Estado cobró un impuesto a su exportación.
+  marca: documentado
+  fuentes:
+  - id: F-0056
+    pagina: presentación
+    nota: «dejar en manos privadas la explotación» y «elevado impuesto a la exportación»
+  - id: F-0026
+    pagina: apdo. 2
+    nota: Propiedad repartida entre chilenos, ingleses y alemanes tras la guerra
+  - id: F-0031
+    pagina: s. p.
+    nota: Firmas inglesas y capitales chilenos, alemanes y otros
+  desacuerdo: 'no'
+  estado: verificada (Claude; falta contraste ChatGPT y aprobación)
+  contraste_claude: ''
+  uso_en_guion: sí
+  texto_guion:
+  - 'G01: Este saco lo sacaron obreros y lo vendió una empresa privada. Pero, al salir de Chile, cobraba
+    el Estado.'
+  - 'G05: La ganancia era de las empresas, en la década de 1890 sobre todo británicas. El impuesto, del
+    Estado.'
+- id: C29
+  origen: Claude, auditoría del 2026-12-08
+  bloque: desarrollo
+  texto: Parte de lo recaudado con el impuesto salitrero financió obras públicas.
+  marca: documentado
+  fuentes:
+  - id: F-0026
+    pagina: apdos. 1 y 3
+    nota: Escuelas, ferrocarriles, edificios públicos
+  - id: F-0027
+    pagina: s. p.
+    nota: Buena parte se destinó a «obras públicas»
+  desacuerdo: 'no'
+  estado: verificada (Claude; falta contraste ChatGPT y aprobación)
+  contraste_claude: ''
+  uso_en_guion: 'no'
+- id: C30
+  origen: Claude, auditoría del 2026-12-08
+  bloque: contexto
+  texto: Tras la guerra del Pacífico, Tarapacá pasó a Chile (Ancón, 1883) y Antofagasta quedó bajo administración
+    chilena (1884) y luego bajo su dominio definitivo (1904).
+  marca: documentado
+  fuentes:
+  - id: F-0051
+    pagina: s. p.
+    nota: Ancón 1883, Pacto de Tregua 1884, Tratado de 1904
+  - id: F-0052
+    pagina: pendiente
+    nota: Texto del tratado de 1904, sin abrir
+  desacuerdo: 'no'
+  estado: pendiente
+  contraste_claude: Falta abrir el texto de Ancón (art. 2) y del tratado de 1904.
+  uso_en_guion: sí, bloqueante
+  texto_guion:
+  - 'G02: Tras la guerra del Pacífico, Chile controlaba el desierto del salitre. Y en Europa lo compraban
+    como abono.'
+- id: C31
+  origen: Claude, auditoría del 2026-12-08
+  bloque: desarrollo
+  texto: En la oficina, el caliche llegaba en carros a los cachuchos, donde se procesaba para separar
+    el salitre.
+  marca: documentado
+  fuentes:
+  - id: F-0057
+    pagina: s. p.
+    nota: 'Sistema Shanks: moledura, separación del salitre, secado en canchas'
+  - id: F-0033
+    pagina: s. p.
+    nota: Carros Decauville y cachuchos
+  - id: F-0042
+    pagina: título de la ficha
+    nota: Carros con caliche «para su descarga en los cachuchos»
+  desacuerdo: 'no'
+  estado: verificada (Claude; falta contraste ChatGPT y aprobación)
+  contraste_claude: ''
+  uso_en_guion: sí
+  texto_guion:
+  - 'G03: El caliche llegaba en carros a enormes tinas, los cachuchos. De ahí salía el salitre: seco,
+    ensacado y en tren hasta el puerto.'
+- id: C32
+  origen: Claude, auditoría del 2026-12-08
+  bloque: desarrollo
+  texto: El salitre viajaba en ferrocarril desde las oficinas hasta los puertos de embarque.
+  marca: documentado
+  fuentes:
+  - id: F-0038
+    pagina: s. p.
+    nota: Transporte por ferrocarril
+  - id: F-0031
+    pagina: s. p.
+    nota: Ferrocarriles salitreros operados por firmas británicas
+  desacuerdo: 'no'
+  estado: verificada (Claude; falta contraste ChatGPT y aprobación)
+  contraste_claude: ''
+  uso_en_guion: sí
+  texto_guion:
+  - 'G03: El caliche llegaba en carros a enormes tinas, los cachuchos. De ahí salía el salitre: seco,
+    ensacado y en tren hasta el puerto.'
+- id: C33
+  origen: Claude, auditoría del 2026-12-08
+  bloque: desarrollo
+  texto: Entre 1890 y 1920, el impuesto salitrero fue la principal fuente de ingresos del Estado chileno.
+  marca: documentado
+  fuentes:
+  - id: F-0026
+    pagina: apdos. 1 y 2
+    nota: «la principal fuente de ingresos del fisco» hasta la crisis de 1929
+  - id: F-0025
+    pagina: 9, tabla 2
+    nota: '1900, 1913 y 1920: 49,3–55,9 %, más que todos los demás derechos de aduana juntos'
+  desacuerdo: 'no'
+  estado: verificada (Claude; falta contraste ChatGPT y aprobación)
+  contraste_claude: 'Formulación cualitativa por defecto del guion: no depende de C03.'
+  uso_en_guion: sí
+  texto_guion:
+  - 'G06: Y entre 1890 y 1920, ese impuesto fue la principal fuente de ingresos del Estado chileno.'
+- id: C34
+  origen: Claude, auditoría del 2026-12-08
+  bloque: matiz
+  texto: Depender de un solo producto dejó al fisco expuesto a los mercados mundiales.
+  marca: interpretacion
+  fuentes:
+  - id: F-0026
+    pagina: apdos. 3 y 7
+    nota: Dependencia de los mercados mundiales; «sobredependencia»
+  - id: F-0027
+    pagina: s. p.
+    nota: 'Lectura de Pinto: modelo «hacia afuera» vulnerable a crisis'
+  desacuerdo: Interpretación de historiadores y economistas.
+  estado: pendiente
+  contraste_claude: Solo inspira la pregunta del cierre; no se afirma en la voz.
+  uso_en_guion: 'no'
+- id: C35
+  origen: Claude, auditoría del 2026-12-08
+  bloque: contexto
+  texto: En los años veinte entraron capitales estadounidenses (Guggenheim) a la industria salitrera.
+  marca: documentado
+  fuentes:
+  - id: F-0031
+    pagina: s. p.
+    nota: Paso del capital británico a intereses estadounidenses
+  desacuerdo: 'no'
+  estado: pendiente
+  contraste_claude: Falta segunda fuente.
+  uso_en_guion: 'no'
+- id: C36
+  origen: Claude, auditoría del 2026-12-08
+  bloque: personajes
+  texto: Los derripiadores trabajaban en los cachuchos y retiraban los ripios (desechos) en carros.
+  marca: documentado
+  fuentes:
+  - id: F-0033
+    pagina: s. p.
+    nota: Derripiadores en cuadrillas, dentro y bajo el cachucho, con carros de ripios
+  - id: F-0044
+    pagina: título de la ficha
+    nota: «Derripiadores Oficina Mapocho»
+  desacuerdo: 'no'
+  estado: verificada (Claude; falta contraste ChatGPT y aprobación)
+  contraste_claude: Reemplaza al particular (C10, pendiente) como personaje P1.
+  uso_en_guion: visual
+- id: C37
+  origen: Claude, auditoría del 2026-12-08
+  bloque: desarrollo
+  texto: Las fichas no siempre equivalían a la moneda de curso legal.
+  marca: documentado
+  fuentes:
+  - id: F-0033
+    pagina: s. p.
+    nota: «no siempre equivalían a la moneda del libre comercio»
+  desacuerdo: 'no'
+  estado: pendiente
+  contraste_claude: Falta segunda fuente abierta (F-0036 según el dossier).
+  uso_en_guion: 'no'
+- id: C38
+  origen: Claude, auditoría del 2026-12-08
+  bloque: escenario
+  texto: Entre 1880/1884 y 1929, Tacna y Arica estuvieron bajo administración chilena; en 1929 Tacna volvió
+    al Perú y Arica quedó en Chile.
+  marca: documentado
+  fuentes:
+  - id: F-0051
+    pagina: s. p.
+    nota: Ocupación y tratado de 1929
+  - id: F-0055
+    pagina: pendiente
+    nota: Texto del tratado, sin abrir
+  desacuerdo: 'no'
+  estado: pendiente
+  contraste_claude: Necesario para la capa de límites de ca. 1905.
+  uso_en_guion: mapa
+- id: C39
+  origen: Claude, auditoría del 2026-12-08
+  bloque: escenario
+  texto: En marzo de 1899 la comisión arbitral entregó a Argentina gran parte de la Puna de Atacama.
+  marca: documentado
+  fuentes:
+  - id: F-0054
+    pagina: s. p.
+    nota: Comisión Buchanan, marzo de 1899
+  - id: F-0053
+    pagina: pendiente
+    nota: Acta de 1899, sin abrir
+  desacuerdo: 'no'
+  estado: pendiente
+  contraste_claude: Necesario para la capa de límites de ca. 1905.
+  uso_en_guion: mapa
+- id: C40
+  origen: Claude, auditoría del 2026-12-08
+  bloque: desarrollo
+  texto: El salitre elaborado se ensacaba para su transporte y embarque.
+  marca: documentado
+  fuentes:
+  - id: F-0057
+    pagina: s. p.
+    nota: Secado en canchas «para su posterior ensacado y embarque»
+  - id: F-0047
+    pagina: grabado
+    nota: 'Embarque en Pisagua, 1891: comprobar sacos al inspeccionar la imagen'
+  desacuerdo: 'no'
+  estado: pendiente
+  contraste_claude: 'El saco es el hilo conductor: si C40 no se aprueba, el saco queda marcado como representación.'
+  uso_en_guion: sí, bloqueante
+  texto_guion:
+  - 'G01: Este saco lo sacaron obreros y lo vendió una empresa privada. Pero, al salir de Chile, cobraba
+    el Estado.'
+  - 'G03: El caliche llegaba en carros a enormes tinas, los cachuchos. De ahí salía el salitre: seco,
+    ensacado y en tren hasta el puerto.'

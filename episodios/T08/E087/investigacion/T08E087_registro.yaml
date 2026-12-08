@@ -1,0 +1,506 @@
+fuentes:
+  - id: F-01
+    nivel: A
+    tipo: documento de trabajo
+    referencia: 'Lüders, Rolf y Gert Wagner (2003). Export Tariff, Welfare and Public Finance:
+      Nitrates from 1880 to 1930. Documento de Trabajo 241, Instituto de Economía, PUC, p.
+      9, tabla 2. Lectura parcial; tabla cotejada visualmente.'
+    enlace: https://www.economia.uc.cl/docs/doctra/dt-241.pdf
+    leido: parcial (tabla 2, p. 9)
+  - id: F-02
+    nivel: B
+    tipo: texto institucional
+    referencia: Ministerio de Hacienda (s. f.). 200 años del Ministerio de Hacienda de la
+      República de Chile, cap. II, 1880–1925, apartados 2 y 3. Consulta parcial, versión web
+      sin paginación.
+    enlace: https://biblio.hacienda.cl/200-anos-del-ministerio-de-hacienda-de-la-republica-de-chile/capitulo-ii-1880-1925-el-ministerio-de-hacienda-durante-el-periodo-parlamentario
+    leido: parcial (apartados citados en referencia)
+  - id: F-03
+    nivel: B
+    tipo: texto institucional
+    referencia: Memoria Chilena, Biblioteca Nacional de Chile (s. f.). Auge y crisis de la
+      industria del salitre. Texto web consultado, sin paginación.
+    enlace: https://www.memoriachilena.gob.cl/602/w3-article-92400.html
+    leido: completo
+  - id: F-04
+    nivel: B
+    tipo: texto institucional
+    referencia: Memoria Chilena (s. f.). Comercialización y publicidad salitrera. Texto web
+      consultado, sin paginación.
+    enlace: https://www.memoriachilena.gob.cl/602/w3-article-92924.html
+    leido: completo
+  - id: F-05
+    nivel: A
+    tipo: artículo
+    referencia: 'Lüders, Rolf y Gert Wagner (2003). Nitrate Export Collapse and the Great
+      Depression: Trigger or Chance? Cuadernos de Economía, 40(121), secciones 1–2 y conclusiones.
+      Lectura parcial en HTML.'
+    enlace: https://www.scielo.cl/scielo.php?pid=S0717-68212003012100055&script=sci_arttext
+    leido: parcial (apartados citados en referencia)
+  - id: F-06
+    nivel: A
+    tipo: artículo
+    referencia: González Miranda, Sergio y Diego Lizama Gavilán (2021). La COSACH y la crisis
+      de la industria salitrera, un intento de estanco comercial (1927–1934). Tiempo Histórico,
+      22, 39–55. Lectura parcial; apartado sobre antecedentes de la crisis. Paginación exacta
+      pendiente.
+    enlace: https://www.scielo.cl/scielo.php?pid=S0719-56992021000100039&script=sci_arttext
+    leido: parcial (apartados citados en referencia)
+  - id: F-07
+    nivel: B
+    tipo: texto institucional
+    referencia: Memoria Chilena (s. f.). Dominio británico sobre el salitre. Texto web consultado,
+      sin paginación.
+    enlace: https://www.memoriachilena.gob.cl/602/w3-article-93304.html
+    leido: completo
+  - id: F-08
+    nivel: A
+    tipo: libro
+    referencia: 'Garcés Feliú, Eugenio (1999). Las ciudades del salitre: un estudio de las
+      oficinas salitreras en la región de Antofagasta. Orígenes, 2.ª ed., 145 pp. Ficha bibliográfica
+      consultada; p. 23 pendiente de nuevo cotejo. Obra protegida.'
+    enlace: https://www.memoriachilena.gob.cl/602/w3-article-7715.html
+    leido: parcial (ficha; página 23 no cotejada)
+  - id: F-09
+    nivel: B
+    tipo: texto institucional
+    referencia: Memoria Chilena, Biblioteca Nacional de Chile. s. f. «trabajadores». Sin paginación.
+    enlace: https://www.memoriachilena.gob.cl/602/w3-article-98181.html
+    leido: completo
+  - id: F-10
+    nivel: B
+    tipo: texto institucional
+    referencia: Memoria Chilena. s. f. «hombres y mujeres». Sin paginación.
+    enlace: https://www.memoriachilena.gob.cl/602/w3-article-98177.html
+    leido: completo
+  - id: F-11
+    nivel: A
+    tipo: artículo
+    referencia: '«El mercado laboral femenino e infantil en Antofagasta: 1880–1930». 2013.
+      Historia, 46(2). DOI 10.4067/S0717-71942013000200002. Autor y paginación por cotejar.'
+    enlace: https://www.scielo.cl/scielo.php?pid=S0717-71942013000200002&script=sci_arttext
+    leido: parcial (introducción y apartado de ocupaciones femeninas; HTML sin paginación)
+  - id: F-12
+    nivel: A
+    tipo: artículo
+    referencia: 'González Miranda, Sergio. 2014. «De espacio heterológico a posición estratégica:
+      el papel político de la cocina pampina en la minería del nitrato chileno». Estudios
+      Atacameños 48. DOI 10.4067/S0718-10432014000200013.'
+    enlace: https://www.scielo.cl/scielo.php?pid=S0718-10432014000200013&script=sci_arttext
+    leido: parcial (introducción; La pulpería y la cocina; figuras 1–4; HTML sin paginación)
+  - id: F-13
+    nivel: B
+    tipo: texto institucional
+    referencia: Memoria Chilena. s. f. «casas y habitaciones pampinas». Sin paginación.
+    enlace: https://www.memoriachilena.gob.cl/602/w3-article-98174.html
+    leido: completo
+  - id: F-14
+    nivel: B
+    tipo: texto institucional
+    referencia: Memoria Chilena. s. f. «campamentos mineros». Sin paginación.
+    enlace: https://www.memoriachilena.gob.cl/602/w3-article-98173.html
+    leido: completo
+  - id: F-15
+    nivel: B
+    tipo: ficha patrimonial
+    referencia: UNESCO. s. f. Oficinas salitreras de Humberstone y Santa Laura. Lista del
+      Patrimonio Mundial, 1178. Sin paginación.
+    enlace: https://whc.unesco.org/es/list/1178
+    leido: parcial (descripción del sitio)
+  - id: F-16
+    nivel: B
+    tipo: guía institucional
+    referencia: Consejo de Monumentos Nacionales. s. f. Apuntes y actividades Patrimonio Mundial,
+      p. 12–13.
+    enlace: https://www.monumentos.gob.cl/sites/default/files/2024-12/Apuntes%20y%20Actividades%20Patrimonio%20Mundial.pdf
+    leido: parcial (p. 12–13; p. 12 inspeccionada visualmente)
+  - id: F-17
+    nivel: B
+    tipo: ficha patrimonial
+    referencia: Museo del Salitre. s. f. «Pulpería». Sin paginación.
+    enlace: https://museodelsalitre.cl/recorrido/pulperia/
+    leido: completo
+  - id: F-18
+    nivel: A
+    tipo: fuente primaria visual
+    referencia: L. Boudat y Ca.. 1889. «Obreros moviendo carros con caliche, oficina Solferino».
+      Biblioteca Nacional de Chile, MC0043243. Pieza única, sin paginación (salvo referencia
+      indicada).
+    enlace: https://www.memoriachilena.gob.cl/602/w3-article-82512.html
+    leido: completo (ficha y miniatura)
+  - id: F-19
+    nivel: A
+    tipo: fuente primaria visual
+    referencia: Autor no identificado. 1906. «Obreros de la pampa salitrera (Álbum Chile en
+      1906, II)». Biblioteca Nacional de Chile, MC0025516. Pieza única, sin paginación (salvo
+      referencia indicada).
+    enlace: https://www.memoriachilena.gob.cl/602/w3-article-76308.html
+    leido: completo (ficha y miniatura)
+  - id: F-20
+    nivel: A
+    tipo: fuente primaria visual
+    referencia: L. Boudat y Ca.. ca. 1900. «Derripiadores Oficina Mapocho». Biblioteca Nacional
+      de Chile, MC0043367. Pieza única, sin paginación (salvo referencia indicada).
+    enlace: https://www.memoriachilena.gob.cl/602/w3-article-82569.html
+    leido: completo (ficha y miniatura)
+  - id: F-21
+    nivel: A
+    tipo: fuente primaria visual
+    referencia: Autor no identificado. ca. 1900. «Trabajadores al interior de un cachucho,
+      oficina Tránsito». Museo Histórico Nacional, MC0007283. Pieza única, sin paginación
+      (salvo referencia indicada).
+    enlace: https://www.memoriachilena.gob.cl/602/w3-article-67919.html
+    leido: parcial (ficha del objeto; imagen original no inspeccionada)
+  - id: F-22
+    nivel: A
+    tipo: fuente primaria visual
+    referencia: L. Boudat y Ca.. 1889. «Pulpería y casas de trabajadores, La Palma». Biblioteca
+      Nacional de Chile, MC0043220. Pieza única, sin paginación (salvo referencia indicada).
+    enlace: https://www.memoriachilena.gob.cl/602/w3-article-82508.html
+    leido: parcial (ficha del objeto; imagen original no inspeccionada)
+  - id: F-23
+    nivel: A
+    tipo: fuente primaria visual
+    referencia: The Illustrated London News. 1891. «Embarque de salitre en Pisagua, n.º 2701,
+      24 enero, p. 117». Biblioteca Nacional de Chile, MC0016851. Pieza única, sin paginación
+      (salvo referencia indicada).
+    enlace: https://www.memoriachilena.gob.cl/602/w3-article-73550.html
+    leido: parcial (ficha del objeto; imagen original no inspeccionada)
+  - id: F-24
+    nivel: A
+    tipo: fuente primaria visual
+    referencia: F. A. Fuentes L.. 1897. «Salitreras de Tarapacá, en E. Espinoza, Jeografía
+      descriptiva, mapa 6». Biblioteca Nacional de Chile, MC0007796. Pieza única, sin paginación
+      (salvo referencia indicada).
+    enlace: https://www.memoriachilena.gob.cl/602/w3-article-68234.html
+    leido: parcial (ficha del objeto; imagen original no inspeccionada)
+  - id: F-25
+    nivel: A
+    tipo: fuente primaria visual
+    referencia: Autor no identificado. ca. 1910. «Niños y pobladores en La Noria». Biblioteca
+      Nacional de Chile, MC0043269. Pieza única, sin paginación (salvo referencia indicada).
+    enlace: https://www.memoriachilena.gob.cl/602/w3-article-82520.html
+    leido: parcial (ficha del objeto; imagen original no inspeccionada)
+  - id: F-26
+    nivel: A
+    tipo: fuente primaria visual
+    referencia: 'Autor no identificado. 1906. «Nitrato di soda del Chile: concime azotato».
+      Biblioteca Nacional de Chile, MC0012208. Pieza única, sin paginación (salvo referencia
+      indicada).'
+    enlace: https://www.memoriachilena.gob.cl/602/w3-article-70503.html
+    leido: parcial (ficha del objeto; imagen original no inspeccionada)
+afirmaciones:
+  - id: C01
+    bloque: gancho
+    texto: El nitrato natural chileno se destinó a fertilizantes de mercados extranjeros,
+      entre ellos Europa.
+    marca: documentado
+    fuentes:
+      - id: F-04
+        pagina: s. p., texto
+        nota: Promoción internacional
+      - id: F-15
+        pagina: s. p., descripción
+        nota: Uso agrícola en Europa y América
+    desacuerdo: 'no'
+    estado: verificada
+  - id: C02
+    bloque: desarrollo
+    texto: El Estado recaudaba un gravamen a la exportación de salitre.
+    marca: documentado
+    fuentes:
+      - id: F-01
+        pagina: 9, tabla 2
+        nota: Ingresos por impuesto
+      - id: F-02
+        pagina: cap. II, apartados 2–3
+        nota: Política fiscal salitrera
+    desacuerdo: 'no'
+    estado: verificada
+  - id: C03
+    bloque: gancho
+    texto: En 1920 el impuesto representó alrededor de la mitad de los ingresos fiscales.
+    marca: documentado
+    fuentes:
+      - id: F-01
+        pagina: 9, tabla 2
+        nota: 49,3 %
+      - id: F-06
+        pagina: apartado antecedentes; página pendiente
+        nota: 49,65 %
+    rango: 49,3 % F-01; 49,65 % F-06
+    desacuerdo: Independencia de bases estadísticas por confirmar.
+    estado: pendiente
+  - id: C04
+    bloque: contexto
+    texto: En los años 1890 hubo predominio de intereses británicos en la industria.
+    marca: documentado
+    fuentes:
+      - id: F-02
+        pagina: cap. II, apartados 2–3
+        nota: Predominio británico
+      - id: F-07
+        pagina: s. p.
+        nota: Dominio británico
+    desacuerdo: 'no'
+    estado: verificada
+  - id: C05
+    bloque: matiz
+    texto: La participación relativa chilena aumentó en las décadas siguientes.
+    marca: documentado
+    fuentes:
+      - id: F-02
+        pagina: cap. II
+        nota: Aumento de participación chilena
+      - id: F-08
+        pagina: 23, pendiente
+        nota: Serie atribuida sin cotejo
+    rango: '1895: 12–13 % chileno; hacia 1925: 65–68 %, aproximaciones de F-02/F-08 sin homogeneizar'
+    desacuerdo: Propiedad, capital y producción no son equivalentes.
+    estado: pendiente
+  - id: C06
+    bloque: desarrollo
+    texto: La competencia de los fertilizantes sintéticos antecedió al colapso de 1929–1930.
+    marca: documentado
+    fuentes:
+      - id: F-03
+        pagina: s. p.
+        nota: Crisis y competencia
+      - id: F-05
+        pagina: secciones 1–2
+        nota: Causas de largo plazo
+    desacuerdo: 'no'
+    estado: verificada
+  - id: C07
+    bloque: matiz
+    texto: Lüders y Wagner interpretan la depresión como agravante o momento de un deterioro
+      previo.
+    marca: interpretacion
+    fuentes:
+      - id: F-05
+        pagina: secciones 1–2 y conclusiones
+        nota: Discusión de causalidad
+      - id: F-06
+        pagina: antecedentes; página pendiente
+        nota: Crisis y reorganización
+    desacuerdo: No atribuir todo a un único choque.
+    estado: verificada
+  - id: C08
+    bloque: huella
+    texto: Humberstone y Santa Laura son patrimonio mundial desde 2005.
+    marca: documentado
+    fuentes:
+      - id: F-15
+        pagina: s. p., ficha
+        nota: Sitio inscrito
+      - id: F-16
+        pagina: '12'
+        nota: Fecha y descripción
+    desacuerdo: 'no'
+    estado: verificada
+  - id: C09
+    bloque: matiz
+    texto: La actividad salitrera no terminó instantáneamente en 1930.
+    marca: documentado
+    fuentes:
+      - id: F-15
+        pagina: s. p., descripción
+        nota: Cultura e industria durante décadas
+      - id: F-16
+        pagina: '12'
+        nota: Cierres y reaperturas; cierre a fines de los cincuenta
+    desacuerdo: 'no'
+    estado: verificada
+  - id: C10
+    bloque: personajes
+    texto: El particular separaba caliche en la faena extractiva.
+    marca: documentado
+    fuentes:
+      - id: F-11
+        pagina: apartado ocupaciones femeninas; s. p.
+        nota: Describe oficio del particular
+      - id: F-19
+        pagina: fotografía única
+        nota: Calichera y trabajadores; no identifica oficio individual
+    desacuerdo: La segunda fuente no identifica el oficio; buscar manual de faenas.
+    estado: pendiente
+  - id: C11
+    bloque: personajes
+    texto: Mujeres pampinas trabajaron en cantinas, lavado y costura.
+    marca: documentado
+    fuentes:
+      - id: F-10
+        pagina: s. p.
+        nota: Enumera oficios
+      - id: F-11
+        pagina: apartado ocupaciones femeninas
+        nota: Censos y documentación de empresas
+      - id: F-12
+        pagina: La pulpería y la cocina
+        nota: Trabajo de cantineras
+    desacuerdo: 'no'
+    estado: verificada
+  - id: C12
+    bloque: desarrollo
+    texto: Las fichas se empleaban como pago y estaban vinculadas al abastecimiento en pulperías.
+    marca: documentado
+    fuentes:
+      - id: F-09
+        pagina: s. p.
+        nota: Pago y equivalencias
+      - id: F-12
+        pagina: La pulpería y la cocina
+        nota: Reivindicación de pago monetario y comercio
+    desacuerdo: 'no'
+    estado: verificada
+  - id: C13
+    bloque: escenario
+    texto: Las oficinas combinaban instalaciones industriales y campamentos de trabajadores.
+    marca: documentado
+    fuentes:
+      - id: F-14
+        pagina: s. p.
+        nota: Campamentos y movilidad
+      - id: F-16
+        pagina: '12'
+        nota: Infraestructura y espacios habitacionales
+    desacuerdo: 'no'
+    estado: verificada
+  - id: C14
+    bloque: escenario
+    texto: En la pampa se utilizaban carros sobre rieles para mover caliche.
+    marca: documentado
+    fuentes:
+      - id: F-18
+        pagina: fotografía única
+        nota: Carros y rieles visibles
+      - id: F-14
+        pagina: s. p.
+        nota: Transporte por ferrocarril; no detalla carros de planta
+    desacuerdo: Falta segundo testimonio específico del transporte interno.
+    estado: pendiente
+  - id: C15
+    bloque: personajes
+    texto: Sombreros de ala, prendas de manga larga y pantalones se observan en fotografías
+      de obreros.
+    marca: documentado
+    fuentes:
+      - id: F-18
+        pagina: fotografía única
+        nota: Prendas visibles
+      - id: F-19
+        pagina: fotografía única
+        nota: Sombreros y pantalones
+    desacuerdo: 'no'
+    estado: verificada
+  - id: C16
+    bloque: escenario
+    texto: Se empleaban calaminas y costra en construcciones pampinas.
+    marca: documentado
+    fuentes:
+      - id: F-12
+        pagina: La pulpería y la cocina
+        nota: Materiales de campamento
+      - id: F-13
+        pagina: s. p.
+        nota: Calamina en mobiliario; no acredita ambos materiales de muros
+    desacuerdo: Buscar inventario arquitectónico de 1880–1930.
+    estado: pendiente
+  - id: C17
+    bloque: escenario
+    texto: El edificio actual de la pulpería de Humberstone data de 1938.
+    marca: documentado
+    fuentes:
+      - id: F-17
+        pagina: Arquitectura
+        nota: Fecha de construcción
+    desacuerdo: Falta segundo inventario o plano fechado.
+    estado: pendiente
+  - id: C18
+    bloque: personajes
+    texto: Los cuatro personajes compuestos y su ropa coloreada son una reconstrucción artística.
+    marca: dramatizacion
+    fuentes:
+      - id: F-18
+        pagina: fotografía única
+        nota: Referencia de silueta obrera
+      - id: F-25
+        pagina: ficha
+        nota: Referencia contextual
+    desacuerdo: Fibras, colores, peinados, ropa de mujer, administrador y aduanero no acreditados.
+    estado: pendiente
+  - id: C19
+    bloque: escenario
+    texto: Trabajadores de Chile, Perú y Bolivia formaron parte de la cultura pampina.
+    marca: documentado
+    fuentes:
+      - id: F-15
+        pagina: s. p.
+        nota: Tres nacionalidades
+      - id: F-11
+        pagina: Volumen y distribución de la población
+        nota: Migración nacional y latinoamericana
+    desacuerdo: 'no'
+    estado: verificada
+  - id: C20
+    bloque: matiz
+    texto: Las series fiscales discrepan para 1880.
+    marca: documentado
+    fuentes:
+      - id: F-01
+        pagina: 9, tabla 2
+        nota: 24,5 %
+      - id: F-02
+        pagina: cap. II
+        nota: aprox. 5 %
+    rango: aprox. 5 % F-02 a 24,5 % F-01
+    desacuerdo: Definiciones y calendario por comprobar; no es intervalo homogéneo.
+    estado: pendiente
+  - id: C21
+    bloque: matiz
+    texto: Las cifras fiscales seleccionadas de 1900, 1913, 1925 y 1930 requieren segunda
+      comprobación.
+    marca: documentado
+    fuentes:
+      - id: F-01
+        pagina: 9, tabla 2
+        nota: 55,9; 51,1; 25,7; 14,9 %
+    desacuerdo: No usar cada año como dato aprobado.
+    estado: pendiente
+  - id: C22
+    bloque: matiz
+    texto: Las cifras fiscales de 1894, 1916 y 1929 requieren segunda comprobación.
+    marca: documentado
+    fuentes:
+      - id: F-06
+        pagina: antecedentes; página pendiente
+        nota: 67,93; 60,16; 23,65 %
+    desacuerdo: No usar cada año como dato aprobado.
+    estado: pendiente
+  - id: C23
+    bloque: matiz
+    texto: Las participaciones exactas de capital de A.5 son provisionales.
+    marca: documentado
+    fuentes:
+      - id: F-08
+        pagina: 23, pendiente
+        nota: Serie atribuida
+      - id: F-02
+        pagina: cap. II
+        nota: Tendencia general
+    rango: 'Británico 1895: 59–60 %; chileno 12–13 %, atribuciones preliminares F-02/F-08'
+    desacuerdo: Falta cotejo de tabla y definición homogénea.
+    estado: pendiente
+  - id: C24
+    bloque: desarrollo
+    texto: Los cien sacos representan cien unidades de ingreso fiscal, no producción física.
+    marca: dramatizacion
+    fuentes:
+      - id: F-01
+        pagina: 9, tabla 2
+        nota: Base de visualización
+      - id: F-06
+        pagina: antecedentes
+        nota: Contraste de 1920
+    desacuerdo: Depende de aprobación C03.
+    estado: pendiente

@@ -5,3 +5,106 @@
 personajes: []
 vestuario: []
 escenarios: []
+
+# Archivo con licencia verificada en su ficha. Los demás recursos de T08E087 tienen código
+# provisional (E087-…) hasta su aprobación: ver episodios/T08/E087/preproduccion.md, pestaña G.
+documentos:
+- id: DOC-0001
+  descripcion: Obreros de la pampa salitrera, 1906 (Álbum Chile en 1906, t. II)
+  epoca: '1906'
+  lugar: Norte Grande
+  origen: archivo
+  autor: Autor no identificado
+  licencia: Patrimonio cultural común (ficha Memoria Chilena)
+  institucion: Biblioteca Nacional de Chile
+  codigo_institucion: MC0025516
+  fuente: F-0043
+  descarga: http://www.memoriachilena.gob.cl/archivos2/thumb750/MC0025516.jpg
+  resolucion: 750 px de ancho
+  episodios:
+  - T08E087: S01
+  ruta_drive: 03_archivo_historico/ (pendiente de descarga)
+  estado: seleccionado
+- id: DOC-0002
+  descripcion: Obreros moviendo carros con caliche para su descarga en los «cachuchos», Oficina Solferino,
+    Tarapacá, 1889
+  epoca: '1889'
+  lugar: Norte Grande
+  origen: archivo
+  autor: L. Boudat y Ca.
+  licencia: Patrimonio cultural común (ficha Memoria Chilena)
+  institucion: Biblioteca Nacional de Chile
+  codigo_institucion: MC0043243
+  fuente: F-0042
+  descarga: http://www.memoriachilena.gob.cl/archivos2/thumb750/MC0043243.jpg
+  resolucion: 750 px de ancho
+  episodios:
+  - T08E087: S04
+  ruta_drive: 03_archivo_historico/ (pendiente de descarga)
+  estado: seleccionado
+- id: DOC-0003
+  descripcion: Derripiadores Oficina Mapocho, hacia 1900
+  epoca: hacia 1900 (según ficha; álbum de 1889)
+  lugar: Norte Grande
+  origen: archivo
+  autor: L. Boudat y Ca.
+  licencia: Patrimonio cultural común (ficha Memoria Chilena)
+  institucion: Biblioteca Nacional de Chile
+  codigo_institucion: MC0043367
+  fuente: F-0044
+  descarga: http://www.memoriachilena.gob.cl/archivos2/thumb750/MC0043367.jpg
+  resolucion: 750 px de ancho
+  episodios:
+  - T08E087: S04
+  ruta_drive: 03_archivo_historico/ (pendiente de descarga)
+  estado: seleccionado
+- id: DOC-0004
+  descripcion: Embarque de salitre en Pisagua, 1891 (grabado, The Illustrated London News, n.º 2701, p.
+    117)
+  epoca: '1891'
+  lugar: Norte Grande
+  origen: archivo
+  autor: The Illustrated London News
+  licencia: Patrimonio cultural común (ficha Memoria Chilena)
+  institucion: Biblioteca Nacional de Chile
+  codigo_institucion: MC0016851
+  fuente: F-0047
+  descarga: http://www.memoriachilena.gob.cl/archivos2/thumb750/MC0016851.jpg
+  resolucion: 750 px de ancho
+  episodios:
+  - T08E087: S06
+  ruta_drive: 03_archivo_historico/ (pendiente de descarga)
+  estado: seleccionado
+- id: DOC-0005
+  descripcion: Salitreras de Tarapacá, mapa 6, en E. Espinoza, Jeografía descriptiva de la República de
+    Chile
+  epoca: '1897'
+  lugar: Norte Grande
+  origen: archivo
+  autor: F. A. Fuentes L.
+  licencia: Patrimonio cultural común (ficha Memoria Chilena)
+  institucion: Biblioteca Nacional de Chile
+  codigo_institucion: MC0007796
+  fuente: F-0048
+  descarga: http://www.memoriachilena.gob.cl/archivos2/pdfs/MC0007796.pdf
+  resolucion: PDF
+  episodios:
+  - T08E087: S03
+  ruta_drive: 03_archivo_historico/ (pendiente de descarga)
+  estado: seleccionado
+- id: DOC-0006
+  descripcion: Pulpería y casas de trabajadores, Oficina La Palma (actual Humberstone), Tarapacá, 1889
+  epoca: '1889'
+  lugar: Norte Grande
+  origen: archivo
+  autor: L. Boudat y Ca.
+  licencia: Patrimonio cultural común (ficha Memoria Chilena)
+  institucion: Biblioteca Nacional de Chile
+  codigo_institucion: MC0043220
+  fuente: F-0046
+  descarga: http://www.memoriachilena.gob.cl/archivos2/thumb750/MC0043220.jpg
+  resolucion: 750 px de ancho
+  episodios:
+  - T08E087: S09
+  ruta_drive: 03_archivo_historico/ (pendiente de descarga)
+  estado: seleccionado
