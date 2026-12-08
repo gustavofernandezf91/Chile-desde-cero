@@ -1,0 +1,559 @@
+# Archivo de verificación — T01E006 · Las momias más antiguas del mundo (piloto 1)
+# Protocolo: sección 11 del documento maestro. Cada afirmación: al menos dos fuentes,
+# una de nivel A o B. Fichas de fuentes en fuentes/F-XXXX.yml.
+# Marcas: documentado · interpretacion · hipotesis · dramatizacion
+# Estados: pendiente · verificada · corregida · retirada
+# Etapa 1 (investigación). El campo «texto» es la afirmación a verificar; cuando exista el
+# guion, cada entrada usada recibirá también «texto_guion» con la frase exacta.
+#
+# Nota de fechas. «7.000 años» en casi toda la literatura son años radiocarbónicos AP
+# (antes de 1950), y «5050 a.C.» es esa misma cifra sin calibrar (7000 − 1950).
+# Calibrada con SHCal20, la fecha más antigua de Camarones-14 da 8028–7570 cal AP,
+# es decir c. 6080–5620 a.C. En pantalla conviene «hace más de 7.000 años», que es
+# cierto con o sin calibrar.
+
+episodio: T01E006
+actualizado: 2026-12-08
+afirmaciones:
+
+# ── Quiénes, dónde, cuándo ────────────────────────────────────────────────
+
+  - id: C01
+    bloque: contexto
+    texto: "Los chinchorro eran pescadores, mariscadores y cazadores de animales marinos de la costa del desierto de Atacama."
+    marca: documentado
+    fuentes:
+      - id: "F-0001"
+      - id: "F-0012"
+        pagina: "73"
+      - id: "F-0004"
+    desacuerdo: "no"
+    estado: verificada
+
+  - id: C02
+    bloque: contexto
+    texto: "Vivieron en la costa entre Ilo, en el sur del Perú, y Antofagasta; sus sitios principales están en Arica y en la desembocadura del río Camarones."
+    marca: documentado
+    fuentes:
+      - id: "F-0012"
+        pagina: "73"
+        nota: "Ilo–Antofagasta"
+      - id: "F-0001"
+        nota: "componentes en Arica y Camarones"
+      - id: "F-0003"
+        nota: "sur del Perú y norte de Chile"
+    desacuerdo: "no"
+    estado: verificada
+
+  - id: C03
+    bloque: contexto
+    texto: "Cronología de la cultura Chinchorro."
+    marca: documentado
+    rango:
+      inicio:
+        - valor: "c. 7020 a.C."
+          fuente: "F-0003"
+          nota: "incluye restos con preservación natural"
+        - valor: "c. 7000 a.C."
+          fuente: "F-0011"
+        - valor: "c. 5450 a.C. (7400 AP)"
+          fuente: "F-0001"
+          nota: "fechas del bien inscrito"
+      fin:
+        - valor: "c. 1500 a.C."
+          fuente: "F-0011"
+        - valor: "c. 1110 a.C."
+          fuente: "F-0003"
+        - valor: "c. 890 a.C. (2840 AP)"
+          fuente: "F-0001"
+    desacuerdo: "sí, depende de qué sitios tempranos se cuentan como Chinchorro y de si se mide la cultura o el bien patrimonial"
+    uso_en_pantalla: "No dar fechas de inicio y fin de la cultura; basta «hace más de 7.000 años» para la momificación (C07)."
+    estado: verificada
+
+  - id: C04
+    bloque: contexto
+    texto: "«Chinchorro» es un nombre puesto por arqueólogos, por la playa Chinchorro de Arica, donde Max Uhle halló las primeras momias en 1917. No sabemos cómo se llamaban a sí mismos."
+    marca: documentado
+    fuentes:
+      - id: "F-0011"
+        nota: "nombre en los años sesenta; hallazgo de 1917"
+      - id: "F-0024"
+        nota: "Max Uhle, 1917"
+    desacuerdo: "no"
+    nota: "La segunda frase es una inferencia por ausencia de registro escrito; no hay fuente que dé una autodenominación."
+    estado: verificada
+
+# ── Qué hacían con sus muertos ─────────────────────────────────────────────
+
+  - id: C05
+    bloque: desarrollo
+    texto: "Los chinchorro desarmaban los cuerpos de sus muertos y los volvían a armar como una figura."
+    marca: documentado
+    fuentes:
+      - id: "F-0001"
+        nota: "«systematically dismembered and reassembled bodies»"
+      - id: "F-0012"
+        pagina: "75"
+      - id: "F-0017"
+    desacuerdo: "no"
+    estado: verificada
+
+  - id: C06
+    bloque: gancho
+    texto: "Son la evidencia más antigua conocida de momificación artificial en el mundo."
+    marca: documentado
+    fuentes:
+      - id: "F-0001"
+      - id: "F-0003"
+      - id: "F-0015"
+    desacuerdo: "no"
+    nota: "«Conocida» importa; la frase no debe decir «las primeras momias de la historia» sin calificar."
+    estado: verificada
+
+  - id: C07
+    bloque: gancho
+    texto: "La momificación artificial comenzó hace más de 7.000 años."
+    marca: documentado
+    rango:
+      - valor: "7000 AP radiocarbónicos ≈ 5050 a.C. sin calibrar"
+        fuente: "F-0003"
+      - valor: "7000 ± 135 AP; 8028–7570 cal AP ≈ 6080–5620 a.C. calibrado"
+        fuente: "F-0007"
+      - valor: "7000 AP"
+        fuente: "F-0002"
+      - valor: "c. 7000 AP"
+        fuente: "F-0005"
+    desacuerdo: "no en el fondo; sí en la forma de expresar la fecha (calibrada o no)"
+    estado: verificada
+
+  - id: C08
+    bloque: desarrollo
+    texto: "Los cuerpos con tratamiento artificial más antiguos están en la desembocadura del río Camarones, unos 100 km al sur de Arica."
+    marca: documentado
+    fuentes:
+      - id: "F-0002"
+        pagina: "69"
+      - id: "F-0004"
+        nota: "sitio Camarones 14"
+      - id: "F-0003"
+    desacuerdo: "no"
+    estado: verificada
+
+  - id: C09
+    bloque: desarrollo
+    texto: "Las primeras momias artificiales son de fetos, recién nacidos y niños pequeños."
+    marca: documentado
+    fuentes:
+      - id: "F-0004"
+        nota: "«The first Chinchorro mummies were those of children»"
+      - id: "F-0005"
+        nota: "«the earliest prepared bodies (c. 7000 bp) belong to newborns and infants»"
+      - id: "F-0017"
+        nota: "muchos cuerpos son de bebés y niños pequeños"
+    desacuerdo: "no"
+    nota: "F-0004 y F-0005 son del mismo autor; F-0017 también. La tabla de F-0007 no indica edades. Pedir en la auditoría una segunda fuente de otro autor (Schiappacasse y Niemeyer 1984, o Standen 1997)."
+    estado: pendiente
+
+  - id: C10
+    bloque: desarrollo
+    texto: "Momificaban a hombres, mujeres y niños de todos los grupos, no solo a una élite."
+    marca: documentado
+    fuentes:
+      - id: "F-0001"
+        nota: "«the entire social spectrum»"
+      - id: "F-0012"
+        pagina: "75"
+        nota: "al inicio casi todos por igual; después no todos, sin patrón social claro"
+    desacuerdo: "matiz, en las fases tardías no se momificó a todos"
+    estado: verificada
+
+  - id: C11
+    bloque: desarrollo
+    texto: "La práctica duró unos 3.000 años."
+    marca: documentado
+    rango:
+      fin:
+        - valor: "c. 1720 a.C. (sin calibrar)"
+          fuente: "F-0003"
+        - valor: "declive c. 3500 AP"
+          fuente: "F-0005"
+        - valor: "c. 1500 a.C. solo barro o máscara"
+          fuente: "F-0012"
+      duracion:
+        - valor: "c. 3.300 años"
+          fuente: "F-0003"
+          nota: "5050–1720 a.C."
+        - valor: "3.500 años"
+          fuente: "F-0017"
+    desacuerdo: "sí, en la fecha de cierre"
+    uso_en_pantalla: "«durante más de tres mil años»"
+    estado: verificada
+
+  - id: C12
+    bloque: desarrollo
+    texto: "Momias negras. Retiraban piel, carne y órganos; reforzaban el esqueleto con palos y juncos; lo cubrían con una pasta de ceniza y arcilla; devolvían la piel; ponían una máscara de arcilla y una peluca de pelo humano, y pintaban todo de negro con manganeso."
+    marca: documentado
+    fuentes:
+      - id: "F-0012"
+        pagina: "75"
+      - id: "F-0017"
+      - id: "F-0011"
+      - id: "F-0005"
+        nota: "manganeso, arcilla gris, peluca"
+    rango:
+      - valor: "c. 5000–3000 a.C."
+        fuente: "F-0012"
+      - valor: "c. 5000–3000 a.C."
+        fuente: "F-0011"
+      - valor: "7000–4500 AP"
+        fuente: "F-0005"
+    desacuerdo: "no"
+    estado: verificada
+
+  - id: C13
+    bloque: desarrollo
+    texto: "Momias rojas. Desarmaban menos el cuerpo; sacaban los órganos por cortes, lo reforzaban con palos, lo rellenaban y lo pintaban con ocre rojo; llevaban una peluca larga."
+    marca: documentado
+    fuentes:
+      - id: "F-0012"
+        pagina: "77"
+      - id: "F-0017"
+      - id: "F-0011"
+    rango:
+      - valor: "c. 2500–2000 a.C."
+        fuente: "F-0012"
+      - valor: "c. 2500–2000 a.C."
+        fuente: "F-0011"
+      - valor: "c. 2000 a.C."
+        fuente: "F-0017"
+    desacuerdo: "no"
+    estado: verificada
+
+  - id: C14
+    bloque: desarrollo
+    texto: "Hubo además momias con vendas de piel y, al final, cuerpos solo cubiertos de barro."
+    marca: documentado
+    fuentes:
+      - id: "F-0003"
+        nota: "estilos vendado y cubierto de barro"
+      - id: "F-0011"
+        nota: "vendada c. 2600 a.C."
+      - id: "F-0012"
+        pagina: "78"
+        nota: "desde c. 1500 a.C. solo barro o máscara"
+    desacuerdo: "fechas del estilo vendado poco precisas"
+    estado: verificada
+
+  - id: C15
+    bloque: matiz
+    texto: "Hay cuerpos más antiguos aún que se conservaron solos, por la sequedad del desierto (Acha, más de 8.000 años)."
+    marca: documentado
+    fuentes:
+      - id: "F-0014"
+        nota: "Acha, más de 8 mil años"
+      - id: "F-0003"
+        nota: "la serie comienza c. 7020 a.C. con preservación natural"
+    desacuerdo: "no"
+    estado: verificada
+
+# ── Antigüedad comparada con Egipto ────────────────────────────────────────
+
+  - id: C16
+    bloque: gancho
+    texto: "La momificación egipcia «clásica» se fecha desde el Reino Antiguo, hacia el 2500 a.C."
+    marca: documentado
+    fuentes:
+      - id: "F-0009"
+        nota: "«generally regarded as the start of true Egyptian mummification c. 2500 BC»"
+      - id: "F-0020"
+        nota: "resinas desde fines del Reino Antiguo, c. 2200 a.C."
+    desacuerdo: "no"
+    estado: verificada
+
+  - id: C17
+    bloque: matiz
+    texto: "En Egipto ya había bálsamos de embalsamamiento en envolturas de difuntos hacia el 4200 a.C., y una momia tratada c. 3700–3500 a.C."
+    marca: documentado
+    fuentes:
+      - id: "F-0009"
+        nota: "Mostagedda, periodo c. 4500–3350 a.C."
+      - id: "F-0019"
+        nota: "muestra más antigua c. 4200 a.C."
+      - id: "F-0010"
+        nota: "momia de Turín c. 3700–3500 a.C."
+    desacuerdo: "si eso ya es «momificación» o solo su antecedente; los autores hablan de antecedentes"
+    estado: verificada
+
+  - id: C18
+    bloque: gancho
+    texto: "Los chinchorro momificaban miles de años antes que los egipcios de los faraones, y más de mil años antes que los primeros bálsamos egipcios conocidos."
+    marca: interpretacion
+    calculo:
+      frente_a_momificacion_clasica: "5050 a.C. sin calibrar → c. 2.550 años; 6080–5620 a.C. calibrado → c. 3.100–3.600 años (contra c. 2500 a.C.)"
+      frente_a_primeros_balsamos: "6080–5620 a.C. calibrado contra c. 4200 a.C. → c. 1.400–1.900 años"
+    fuentes:
+      - id: "F-0007"
+      - id: "F-0009"
+      - id: "F-0019"
+      - id: "F-0003"
+    desacuerdo: "sí. La frase popular «dos mil años antes que Egipto» (F-0017, prensa) es una sola cifra que no aguanta los dos puntos de comparación. No usarla."
+    uso_en_pantalla: "«miles de años antes que las momias de los faraones»; el matiz de los bálsamos va en el bloque 5."
+    estado: verificada
+
+  - id: C19
+    bloque: desarrollo
+    texto: "La técnica era distinta. Los egipcios embalsamaban y envolvían el cuerpo entero; los chinchorro lo desarmaban y lo reconstruían como una escultura."
+    marca: documentado
+    fuentes:
+      - id: "F-0001"
+      - id: "F-0012"
+      - id: "F-0009"
+        nota: "envolturas con agentes de embalsamamiento"
+    desacuerdo: "no"
+    estado: verificada
+
+# ── Por qué lo hacían (lo que se discute) ──────────────────────────────────
+
+  - id: C20
+    bloque: matiz
+    texto: "Nadie sabe con certeza por qué empezaron a momificar."
+    marca: documentado
+    fuentes:
+      - id: "F-0004"
+        nota: "«we do not know why»"
+      - id: "F-0006"
+        nota: "los autores no pueden medir el peso de cada factor"
+      - id: "F-0002"
+        nota: "«presumably»"
+    desacuerdo: "no"
+    estado: verificada
+
+  - id: C21
+    bloque: matiz
+    texto: "Una hipótesis apunta al arsénico. El agua del río Camarones tiene unos 1.000 microgramos de arsénico por litro, cien veces lo aceptable para la OMS; eso habría causado abortos y muertes de bebés, y la momificación habría empezado por ellos."
+    marca: hipotesis
+    fuentes:
+      - id: "F-0004"
+      - id: "F-0017"
+      - id: "F-0021"
+    autor: "Bernardo Arriaza (2005)"
+    desacuerdo: "es una propuesta de un autor; en pantalla se nombra como hipótesis"
+    estado: verificada
+
+  - id: C22
+    bloque: matiz
+    texto: "Otra hipótesis apunta al clima. Un periodo más húmedo habría aumentado la población; en un desierto donde los muertos no se descomponen, convivir con ellos habría llevado a manipularlos."
+    marca: hipotesis
+    fuentes:
+      - id: "F-0006"
+      - id: "F-0022"
+    autor: "Marquet y otros (2012)"
+    desacuerdo: "es un modelo; los propios autores lo presentan como hipótesis"
+    estado: verificada
+
+  - id: C23
+    bloque: matiz
+    texto: "Muchos arqueólogos leen las momias como una forma de mantener a los antepasados entre los vivos; algunas se sacaban de la tumba, se exhibían o se reparaban."
+    marca: interpretacion
+    fuentes:
+      - id: "F-0012"
+        pagina: "78"
+        nota: "veneración de los antepasados; momias expuestas y reparadas"
+      - id: "F-0011"
+        nota: "algunas exhibidas de pie en los campamentos"
+      - id: "F-0001"
+        nota: "papel social fundamental de los muertos"
+    desacuerdo: "interpretación extendida, no demostrada"
+    estado: verificada
+
+  - id: C24
+    bloque: matiz
+    texto: "Bernardo Arriaza propone que la momificación nació del duelo por los bebés muertos y fue una forma de arte para sobrellevarlo."
+    marca: interpretacion
+    fuentes:
+      - id: "F-0005"
+      - id: "F-0021"
+    desacuerdo: "propuesta reciente (2025) de un autor"
+    estado: verificada
+
+# ── Modo de vida (para escenarios y personajes) ────────────────────────────
+
+  - id: C25
+    bloque: contexto
+    texto: "Vivían del mar. Pescaban con anzuelos de concha de choro zapato y de espina de cactus, sedales de fibra y pesas de piedra; cazaban lobos marinos y aves con arpones, y mariscaban."
+    marca: documentado
+    fuentes:
+      - id: "F-0011"
+        nota: "anzuelos de concha, sedales, pesas"
+      - id: "F-0008"
+        nota: "anzuelos de espina, sedales, pesas, 37 cabezales de arpón"
+      - id: "F-0014"
+        nota: "anzuelo de quisco"
+      - id: "F-0018"
+        nota: "anzuelo de concha surge en Arica"
+      - id: "F-0012"
+        nota: "caza de mamíferos marinos"
+    desacuerdo: "no"
+    estado: verificada
+
+  - id: C26
+    bloque: contexto
+    texto: "No tenían cerámica, metales ni telares; trabajaban piedra, hueso, concha, madera, pieles y fibras vegetales."
+    marca: documentado
+    fuentes:
+      - id: "F-0004"
+      - id: "F-0012"
+        pagina: "73"
+      - id: "F-0001"
+    desacuerdo: "no"
+    estado: verificada
+
+  - id: C27
+    bloque: escenario
+    texto: "Sus casas eran chozas circulares, en parte bajo el nivel del suelo, con cortavientos y techos de junco, junto a montículos de conchas."
+    marca: documentado
+    fuentes:
+      - id: "F-0011"
+    desacuerdo: "no"
+    nota: "Falta una segunda fuente A o B; solo para escenarios, no va en la narración."
+    estado: pendiente
+
+  - id: C28
+    bloque: escenario
+    texto: "Envolvían a sus muertos en esteras tejidas de fibra vegetal (totora, junco)."
+    marca: documentado
+    fuentes:
+      - id: "F-0002"
+        pagina: "69"
+      - id: "F-0011"
+      - id: "F-0012"
+    desacuerdo: "no"
+    estado: verificada
+
+# ── Vestimenta (base de las fichas de personajes, etapa 3) ─────────────────
+
+  - id: C29
+    bloque: personajes
+    texto: "La prenda más documentada es el faldellín, una falda corta de fibra vegetal macerada o de fibra de camélido, de 50 a 70 cm en adultos, a veces en dos o tres capas; aparece desde recién nacidos hasta adultos y sobre todo en mujeres."
+    marca: documentado
+    fuentes:
+      - id: "F-0008"
+        pagina: "181-182"
+      - id: "F-0013"
+      - id: "F-0012"
+        pagina: "73"
+        nota: "faldellín de lana como pieza habitual"
+    desacuerdo: "no"
+    estado: verificada
+
+  - id: C30
+    bloque: personajes
+    texto: "Los hombres llevan con más frecuencia un cobertor púbico de fibra de camélido o vegetal."
+    marca: documentado
+    fuentes:
+      - id: "F-0008"
+        pagina: "183"
+        nota: "4 hombres y 2 mujeres"
+    desacuerdo: "no"
+    nota: "Una sola fuente y muestra pequeña. Falta segunda fuente."
+    estado: pendiente
+
+  - id: C31
+    bloque: personajes
+    texto: "Usaban cintillos en la cabeza, de fibra de camélido o de cabello humano, y collares de valvas de choro zapato y semillas."
+    marca: documentado
+    fuentes:
+      - id: "F-0008"
+        pagina: "184-185"
+      - id: "F-0005"
+        nota: "cintillos"
+      - id: "F-0013"
+        nota: "collares de semillas y conchas en Arica"
+    desacuerdo: "no"
+    estado: verificada
+
+  - id: C32
+    bloque: personajes
+    texto: "Se cubrían con mantas de piel de camélido y, con menos frecuencia, de pelícano o lobo marino."
+    marca: documentado
+    fuentes:
+      - id: "F-0008"
+        pagina: "185"
+      - id: "F-0011"
+        nota: "pieles de pelícano o camélido en las momias naturales"
+      - id: "F-0012"
+        pagina: "77"
+        nota: "pieles de lobo en el fardo"
+    desacuerdo: "no"
+    estado: verificada
+
+  - id: C33
+    bloque: personajes
+    texto: "Toda la vestimenta conocida viene de entierros; no sabemos si era la ropa de todos los días."
+    marca: documentado
+    fuentes:
+      - id: "F-0013"
+      - id: "F-0008"
+        pagina: "202"
+        nota: "faldellines hechos para el rito; algunos sin uso"
+    desacuerdo: "no"
+    consecuencia: "los personajes vivos son dramatización basada en el ajuar funerario"
+    estado: verificada
+
+  - id: C34
+    bloque: personajes
+    texto: "No se registra calzado en el ajuar Chinchorro revisado; los personajes van descalzos."
+    marca: interpretacion
+    fuentes:
+      - id: "F-0008"
+        nota: "el inventario de Morro 1 no incluye sandalias"
+    desacuerdo: "no"
+    nota: "Conclusión por ausencia. Las sandalias de la costa de Arica corresponden a pescadores muy posteriores."
+    estado: pendiente
+
+# ── Huella en el presente ─────────────────────────────────────────────────
+
+  - id: C35
+    bloque: huella
+    texto: "En 2021 la UNESCO inscribió los asentamientos y la momificación artificial chinchorro en la Lista del Patrimonio Mundial, con tres sitios: el Faldeo Norte del Morro de Arica, Colón 10 y la desembocadura de Camarones."
+    marca: documentado
+    fuentes:
+      - id: "F-0001"
+      - id: "F-0002"
+      - id: "F-0015"
+        nota: "44.ª sesión, julio de 2021"
+    desacuerdo: "no"
+    estado: verificada
+
+  - id: C36
+    bloque: huella
+    texto: "En Colón 10, en pleno centro de Arica, aparecieron decenas de cuerpos en 2004 al estudiar el suelo para un edificio. Hoy se ven en el mismo lugar donde fueron enterrados, bajo un piso de vidrio."
+    marca: documentado
+    fuentes:
+      - id: "F-0002"
+        pagina: "69"
+        nota: "48 cuerpos conservados en su lugar; compra de la UTA en 2006; museo en 2009"
+      - id: "F-0016"
+        nota: "hallazgo de 2004 en estudios de mecánica de suelo"
+      - id: "F-0023"
+        nota: "plataforma de vidrio sobre la arena"
+    rango:
+      cuerpos:
+        - valor: "48"
+          fuente: "F-0002"
+        - valor: "alrededor de 50"
+          fuente: "prensa (La Tercera; no es A ni B)"
+    desacuerdo: "cifra de cuerpos varía según se cuenten los excavados o los exhibidos"
+    uso_en_pantalla: "«decenas», sin cifra"
+    estado: verificada
+
+  - id: C37
+    bloque: huella
+    texto: "El río Camarones sigue teniendo hoy niveles altos de arsénico."
+    marca: documentado
+    fuentes:
+      - id: "F-0004"
+        nota: "mediciones actuales de c. 1000 µg/L"
+    desacuerdo: "no"
+    nota: "Falta una segunda fuente actual (por ejemplo, un informe de la Dirección General de Aguas o del Ministerio de Salud)."
+    estado: pendiente
