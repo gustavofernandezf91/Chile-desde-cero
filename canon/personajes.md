@@ -11,11 +11,11 @@ serie y no se reutilizan en ningún episodio.
 1. Claude investiga el personaje (época, lugar, vestuario documentado) y escribe su ficha.
 2. Claude entrega a Gustavo **un prompt completo por personaje**: bloque de estilo fijo +
    bloque del personaje + bloque técnico.
-3. Gustavo genera la hoja en ChatGPT y la sube a `00_entrada` en Drive.
+3. Gustavo genera la hoja en ChatGPT y la envía por el chat a Claude.
 4. Claude revisa la hoja contra este canon y contra la ficha (estilo, vestuario, anacronismos).
    Si algo falla, entrega un prompt de corrección.
-5. Aprobada la hoja, el motor separa cada pose (`motor/extraer_poses.py`) y el personaje
-   entra al catálogo con su código PER.
+5. Aprobada la hoja, Claude la guarda en `01_personajes` de Drive, el motor separa cada pose
+   (`motor/extraer_poses.py`) y el personaje entra al catálogo con su código PER.
 6. Para nuevas poses del mismo personaje en episodios posteriores, se adjunta en ChatGPT
    **su propia hoja aprobada** para mantenerlo idéntico.
 
