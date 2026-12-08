@@ -18,3 +18,15 @@ Este repositorio es independiente de la producción habitual de Otro.Dato.
 
 Imágenes, audio y video renderizado **no** se suben aquí: van a la carpeta de Drive de la
 serie. El repositorio guarda textos, datos, código y referencias livianas.
+
+Carpeta de Drive de la serie (medios pesados y entrada de archivos):
+https://drive.google.com/drive/folders/1b-ZgEWJf9yr2hIX4A9Y3-lEMzTBcM681
+
+| Carpeta de Drive | Uso |
+| --- | --- |
+| `00_entrada` | Lo que Gustavo sube desde el celular: hojas de ChatGPT, MP3 de ElevenLabs |
+| `01_personajes` | Hojas de personajes originales y poses extraídas |
+| `02_escenarios_y_herramientas` | Capas de dioramas, lugares ancla, desplegables, cortes |
+| `03_archivo_historico` | Fotos y documentos reales con su licencia |
+| `04_audio` | Locuciones, música y efectos |
+| `05_renders` | Videos terminados y compilados |
